@@ -20,13 +20,29 @@ En skill for [Claude](https://claude.ai) som lager og retter tegninger i PCSCHEM
 | `skills/pcschematic/scripts/render.py` | Forhåndsvisning som PNG (krever Pillow) |
 | `skills/pcschematic/scripts/example.py` | Minste eksempel: start/stopp med holdekontakt |
 
-## Slik bruker du den
+## Slik installerer du skillen
 
-1. Last ned repoet (**Code → Download ZIP**).
-2. Claude-appen: pakk mappen `skills/pcschematic` som egen ZIP og last den opp som skill.
-   Claude Code: kopier mappen til `~/.claude/skills/`.
-3. Legg ved en `.PRO`-fil du har tegnet selv (brukes som mal), sammen med oppgaveteksten.
-4. Skriv for eksempel: *«/pcschematic lag en vender med forrigling og endebrytere»*.
+### Claude (nett- eller skrivebordsappen)
+
+1. Trykk **Code → Download ZIP** øverst på denne siden, og pakk ut filen.
+2. Gå inn i `skills/`. Høyreklikk på mappen `pcschematic` og lag en ZIP av den
+   (Windows: **Komprimer til ZIP-fil**). ZIP-filen skal inneholde selve mappen, ikke bare filene i den.
+3. Slå på kjøring av kode og filoppretting i innstillingene til Claude, hvis det ikke allerede er på.
+4. Gå til **Customize → Skills**, trykk **+**, velg **Create skill** og så **Upload a skill**.
+   Ser du **Plugins** i sidemenyen i stedet: trykk **Plugins → Add → Upload plugin**.
+5. Last opp `pcschematic.zip` og sjekk at skillen er slått på.
+
+### Claude Code
+
+Kopier mappen `skills/pcschematic` til `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`),
+og start Claude Code på nytt.
+
+### Første gang du bruker den
+
+1. Start en ny samtale.
+2. Legg ved en `.PRO`-fil du har tegnet selv (brukes som mal) og oppgaveteksten.
+3. Skriv for eksempel: *«/pcschematic lag en vender med forrigling og endebrytere»*.
+4. Åpne filen du får tilbake i PCSCHEMATIC og kontroller den.
 
 Skriptene kan også kjøres alene, fra `skills/pcschematic/`:
 
