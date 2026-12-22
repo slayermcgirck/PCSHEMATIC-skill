@@ -1,0 +1,6 @@
+# egne tegninger og forhåndsvisninger skal ikke lastes opp
+*.PRO
+*.pro
+*.PROlck
+*.png
+__pycache__/
