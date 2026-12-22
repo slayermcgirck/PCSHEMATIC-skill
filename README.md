@@ -22,6 +22,25 @@ En skill for [Claude](https://claude.ai) som lager og retter tegninger i PCSCHEM
 
 ## Slik installerer du skillen
 
+### Enklest: la Claude gjøre det
+
+Kopier teksten under (kopiknappen øverst til høyre i boksen) og send den til Claude:
+
+```text
+Hjelp meg å installere skillen fra https://github.com/slayermcgirck/PCSHEMATIC-skill
+
+1. Hent repoet og les alle filene i skills/pcschematic. Forklar kort hva skriptene gjør,
+   og si fra hvis noe ser utrygt ut.
+2. Pakk hele mappen pcschematic som pcschematic.skill (en ZIP med selve mappen øverst),
+   uten å endre innholdet, og send meg filen.
+3. Forklar hvordan jeg lagrer den som skill.
+
+Får du ikke hentet repoet, si fra, så laster jeg opp ZIP-filen i stedet.
+```
+
+Trykk deretter på lagre som skill på filkortet du får tilbake. Valget avhenger av appen og
+innstillingene dine. Mangler det, kan du laste opp filen manuelt som forklart under.
+
 ### Claude (nett- eller skrivebordsappen)
 
 1. Trykk **Code → Download ZIP** øverst på denne siden, og pakk ut filen.
